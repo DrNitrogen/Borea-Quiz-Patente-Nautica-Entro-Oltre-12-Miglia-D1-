@@ -67,47 +67,81 @@
       border-radius: 8px;
       margin: 16px 0;
     }
+    ul {
+      padding-left: 20px;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>Privacy Policy — Quiz Patente Nautica 12M &amp; D1</h1>
-    <p class="meta">Ultimo aggiornamento: 16 dicembre 2026 · Titolare: Quiz Patente Nautica · Contatto: <a href="mailto:quiznautica@protonmail.com">quiznautica@protonmail.com</a></p>
+    <p class="meta">Ultimo aggiornamento: 19 dicembre 2026 · Titolare del trattamento: <strong>Davide Zijno</strong> (account sviluppatore Google Play: <strong>Linea Lab</strong>) · Contatto: <a href="mailto:quiznautica@protonmail.com">quiznautica@protonmail.com</a></p>
 
     <div class="notice">
-      <strong>Funzionamento 100% offline e zero login:</strong> l'applicazione non richiede registrazione, account o profili utente. I progressi di studio restano memorizzati localmente sul dispositivo.
+      <strong>Funzionamento 100% offline e zero login:</strong> l'applicazione non richiede registrazione, account o profili utente. I progressi di studio e i promemoria restano memorizzati localmente sul dispositivo.
     </div>
 
     <h2>1. Dati salvati esclusivamente sul dispositivo</h2>
-    <p>L'app salva in locale (database SQLite sul telefono/tablet) esclusivamente i dati necessari al funzionamento didattico:</p>
+    <p>L'app salva in locale (database SQLite sul telefono/tablet) esclusivamente i dati necessari al funzionamento didattico e alle utility di studio:</p>
     <ul>
-      <li>preferenze di studio (percorso scelto Entro 12 Miglia / D1, opzione Vela, tema chiaro/scuro, obiettivo giornaliero e data esame opzionale);</li>
-      <li>risposte alle simulazioni, cronologia sessioni e coda di ripasso spaziato (algoritmo SM-2);</li>
+      <li>preferenze di studio (percorso scelto Entro 12 Miglia / Oltre 12 Miglia / D1, opzione Vela, tema chiaro/scuro, obiettivo giornaliero e data esame opzionale);</li>
+      <li>risposte alle simulazioni, cronologia sessioni, cursori per capitolo, nodi imparati e coda di ripasso spaziato (algoritmo SM-2);</li>
+      <li>dati del <strong>Compagno di Bordo</strong> (stato spunta della checklist dotazioni e promemoria locali scadenze come patente, razzi, zattera, estintori o assicurazione RC);</li>
       <li>impostazione dei promemoria locali (notifiche pianificate sul dispositivo senza server push);</li>
-      <li>stato dei contatori d'uso gratuito e cache locale dello stato Pro.</li>
+      <li>stato dei contatori d'uso gratuito, cache locale dello stato Pro e scelta di consenso alle statistiche anonime di utilizzo.</li>
     </ul>
-    <p>L'utente può azzerare in qualsiasi momento i progressi di studio dalla sezione <em>Impostazioni &rarr; Reimposta progressi studio</em> oppure disinstallando l'app.</p>
+    <p>L'utente può azzerare in qualsiasi momento i progressi di studio da <em>Impostazioni &rarr; Reimposta progressi studio</em>, eliminare singole scadenze dal Compagno di Bordo oppure rimuovere tutti i dati locali disinstallando l'app.</p>
 
     <h2>2. Segnalazioni di errori nei quiz</h2>
-    <p>Quando l'utente sceglie volontariamente di segnalare un refuso su un quesito tramite <em>Segnala un errore</em>, vengono trasmessi solo i dati tecnici della segnalazione (ID app, ID quesito, capitolo, versione domanda, categoria del problema, eventuale testo della domanda e nota opzionale inserita dall'utente) verso il nostro endpoint dedicato, che li inoltra alla casella di supporto <a href="mailto:quiznautica@protonmail.com">quiznautica@protonmail.com</a>. Non vengono raccolti nome, email dell'utente o identificativi personali, salvo che l'utente non li inserisca spontaneamente nelle note.</p>
+    <p>Quando l'utente sceglie volontariamente di segnalare un refuso su un quesito tramite <em>Segnala un errore</em>, vengono trasmessi in HTTPS solo i dati tecnici della segnalazione (ID app, ID quesito, capitolo, versione domanda, categoria del problema, eventuale testo della domanda e nota opzionale inserita dall'utente) verso il nostro endpoint dedicato, che li inoltra alla casella di supporto <a href="mailto:quiznautica@protonmail.com">quiznautica@protonmail.com</a>. Non raccogliamo nome, email dell'utente o identificativi personali: si invita a non inserirli nelle note libere.</p>
 
     <h2>3. Aggiornamenti OTA del listato quiz</h2>
-    <p>L'app può verificare in background o su richiesta manuale in <em>Impostazioni</em> la disponibilità di correzioni al listato quiz scaricando file statici JSON con verifica crittografica SHA-256. Questa richiesta è una normale lettura HTTP GET anonima priva di cookie o credenziali utente.</p>
+    <p>L'app può verificare in background o su richiesta manuale in <em>Impostazioni</em> la disponibilità di correzioni al listato quiz scaricando file statici JSON via HTTPS con verifica crittografica SHA-256. Questa richiesta è una normale lettura HTTP GET anonima priva di cookie o credenziali utente.</p>
 
     <h2>4. Acquisti in-app e Abbonamenti (Google Play &amp; RevenueCat)</h2>
-    <p>Eventuali acquisti dell'accesso Pro (Pass Sprint 1 mese, Pass Esame 3 mesi, Accesso a Vita) sono processati direttamente da Google Play Billing tramite l'infrastruttura RevenueCat. Lo sviluppatore non ha accesso ai dati della carta di pagamento.</p>
+    <p>Eventuali acquisti dell'accesso Pro (<em>Pass Sprint</em> 1 mese, <em>Pass Esame Completo</em> 3 mesi, <em>Accesso a Vita</em> una tantum) sono processati direttamente da Google Play Billing tramite l'infrastruttura RevenueCat. Lo sviluppatore non riceve né conserva i dati della carta di pagamento. Gli abbonamenti possono essere gestiti o disdetti in qualsiasi momento su <em>Google Play Store &rarr; Pagamenti e abbonamenti &rarr; Abbonamenti</em>.</p>
 
     <h2>5. Annunci premianti volontari e Consenso GDPR (Google AdMob / UMP)</h2>
-    <p>L'app non mostra banner né interstitial automatici. Solo se l'utente sceglie volontariamente di guardare un video premiante (Rewarded Ad) per sbloccare una spiegazione o una simulazione extra, Google Mobile Ads può trattare identificatori pubblicitari secondo le scelte di consenso raccolte tramite Google UMP SDK (modificabili in <em>Impostazioni &rarr; Preferenze privacy annunci</em>).</p>
+    <p>L'app non mostra banner né interstitial automatici. Solo se l'utente sceglie volontariamente di guardare un video premiante (<em>Rewarded Ad</em>) per sbloccare una spiegazione o una simulazione extra, Google Mobile Ads può trattare identificatori pubblicitari nel rispetto delle scelte di consenso raccolte tramite Google UMP SDK (aggiornabili in qualsiasi momento in <em>Impostazioni &rarr; Preferenze privacy annunci (GDPR)</em>, visibile quando richiesto dalla normativa europea). I contenuti pubblicitari sono limitati alla classificazione massima <code>T</code> (adatta al pubblico 16+).</p>
 
     <h2>6. Statistiche anonime di utilizzo (Firebase Analytics)</h2>
-    <p>Per migliorare stabilità ed esperienza d'uso possono essere raccolti eventi aggregati e anonimi del funnel dell'app (es. completamento diagnostico, apertura paywall, uso moduli didattici), senza profilazione individuale né incrocio con identità personali.</p>
+    <p>Per migliorare stabilità ed esperienza didattica possono essere raccolti eventi aggregati e anonimi del funnel dell'app (es. completamento diagnostico, apertura paywall, uso moduli didattici), senza profilazione individuale né incrocio con identità personali. In conformità al GDPR, i segnali pubblicitari sono disattivati di default (Google Consent Mode v2) e l'utente può disattivare in qualsiasi momento le statistiche anonime da <em>Impostazioni &rarr; Statistiche anonime di utilizzo</em>.</p>
 
-    <h2>7. Avviso di indipendenza da Enti Governativi</h2>
+    <h2>7. Basi giuridiche del trattamento (Art. 6 GDPR)</h2>
+    <ul>
+      <li><strong>Esecuzione del servizio richiesto (Art. 6.1.b GDPR):</strong> funzionamento offline, salvataggio locale progressi/Compagno di Bordo, gestione acquisti Pro e ripristino acquisti, invio volontario di segnalazioni errori.</li>
+      <li><strong>Consenso esplicito (Art. 6.1.a GDPR):</strong> personalizzazione/erogazione degli annunci premianti (Google UMP SDK) e raccolta di statistiche anonime in ambito SEE, revocabile in ogni momento dalle Impostazioni.</li>
+      <li><strong>Legittimo interesse (Art. 6.1.f GDPR):</strong> sicurezza dell'infrastruttura, prevenzione frodi/abusi sugli endpoint e aggiornamento tecnico statico dei listati quiz (OTA).</li>
+    </ul>
+
+    <h2>8. Fornitori terzi (Sub-responsabili) e trasferimenti extra-UE</h2>
+    <p>Per le sole funzioni opzionali o online sopra descritte l'app si avvale dei seguenti fornitori, che possono trattare dati anche al di fuori dello Spazio Economico Europeo sulla base di decisioni di adeguatezza (es. EU-U.S. Data Privacy Framework) o Clausole Contrattuali Standard (SCC):</p>
+    <ul>
+      <li><strong>Google LLC</strong> (Google Play Billing, AdMob/UMP, Firebase Analytics) — <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+      <li><strong>RevenueCat Inc.</strong> (gestione abbonamenti ed entitlement Pro) — <a href="https://www.revenuecat.com/privacy" rel="noopener noreferrer">revenuecat.com/privacy</a></li>
+      <li><strong>Cloudflare Inc.</strong> (instradamento HTTPS delle segnalazioni quiz) — <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">cloudflare.com/privacypolicy</a></li>
+      <li><strong>Resend Inc. / Brevo (Sendinblue SAS)</strong> (inoltro email tecnico delle segnalazioni verso la casella di supporto) — <a href="https://resend.com/legal/privacy-policy" rel="noopener noreferrer">resend.com/legal/privacy-policy</a> · <a href="https://www.brevo.com/legal/privacypolicy/" rel="noopener noreferrer">brevo.com/legal/privacypolicy</a></li>
+      <li><strong>GitHub Inc.</strong> (hosting statico GitHub Pages per file OTA e questa Privacy Policy) — <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">docs.github.com privacy</a></li>
+    </ul>
+
+    <h2>9. Tempi di conservazione dei dati</h2>
+    <ul>
+      <li><strong>Dati locali sul dispositivo:</strong> conservati finché l'utente non li azzera da Impostazioni o disinstalla l'app.</li>
+      <li><strong>Segnalazioni errori inviate via email:</strong> conservate per il tempo necessario alla verifica/correzione del quesito e comunque non oltre 12 mesi dalla ricezione.</li>
+      <li><strong>Dati trattati da terze parti (Google, RevenueCat):</strong> conservati secondo le rispettive politiche di retention e gli obblighi di legge contabili/fiscali.</li>
+    </ul>
+
+    <h2>10. Minori (pubblico 16+)</h2>
+    <p>L'app è destinata a candidati dai <strong>16 anni in su</strong> (età minima per la Patente Nautica D1) e ad adulti (18+). In conformità all'Art. 2-quinquies del Codice Privacy italiano (soglia di consenso digitale a 14 anni), non raccogliamo consapevolmente dati personali di minori di 13 anni. Se un genitore o tutore ritiene che un minore abbia inviato dati personali nelle note di segnalazione, può scriverci per l'immediata rimozione.</p>
+
+    <h2>11. Avviso di indipendenza da Enti Governativi</h2>
     <p><strong>Quiz Patente Nautica 12M &amp; D1</strong> è uno strumento di studio privato e indipendente: non è affiliato, approvato né collegato al Ministero delle Infrastrutture e dei Trasporti (MIT) o alla Guardia Costiera. Fonti ufficiali pubbliche: <a href="https://www.mit.gov.it/" rel="noopener noreferrer">mit.gov.it</a> e <a href="https://www.ilportaledellautomobilista.it/" rel="noopener noreferrer">ilportaledellautomobilista.it</a>.</p>
 
-    <h2>8. Diritti dell'utente (GDPR) e Contatti</h2>
-    <p>Ai sensi del Regolamento (UE) 2016/679 (GDPR), per qualsiasi richiesta di informazioni, chiarimenti o cancellazione di eventuali segnalazioni inviate, puoi scrivere a <a href="mailto:quiznautica@protonmail.com">quiznautica@protonmail.com</a>.</p>
+    <h2>12. Avvertenza di sicurezza marittima e uso didattico</h2>
+    <p>Tutte le schede (Tavola COLREG, Prontuario Carteggio, formule, nodi e checklist/scadenze del Compagno di Bordo) hanno scopo esclusivamente didattico e di promemoria indicativo (rif. D.M. 146/2008). Non sostituiscono carte nautiche ufficiali, pubblicazioni nautiche, strumenti di bordo certificati né la verifica della normativa vigente prima di prendere il mare.</p>
+
+    <h2>13. Diritti dell'utente (Artt. 15–22 GDPR) e Reclamo</h2>
+    <p>Ai sensi del Regolamento (UE) 2016/679 (GDPR), hai diritto di chiedere accesso, rettifica, cancellazione, limitazione, opposizione al trattamento, portabilità ove applicabile e revoca del consenso in ogni momento scrivendo a <a href="mailto:quiznautica@protonmail.com">quiznautica@protonmail.com</a>. Hai inoltre il diritto di proporre reclamo all'Autorità di controllo competente: <a href="https://www.garanteprivacy.it/" rel="noopener noreferrer">Garante per la Protezione dei Dati Personali</a>.</p>
   </main>
 </body>
 </html>
